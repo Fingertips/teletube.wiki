@@ -10,6 +10,12 @@ Teletube and the SWITCHtube API are under **active development** and things **wi
     mv Teletube.app /Applications
     /Applications/Teletube.app/Contents/MacOS/teletube --help
 
+## Configure
+
+Run the following, but make sure to replace `<token>` with your actual token.
+
+    /Applications/Teletube.app/Contents/MacOS/teletube config --endpoint https://tube.switch.ch --token <token>
+
 ## Troubleshooting
 
 If you get a message about a binary not allowed to run because it was downloaded from the internet, this may help:
