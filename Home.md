@@ -5,7 +5,7 @@ Teletube and the SWITCHtube API are under **active development** and things **wi
 ## Install
 
     curl -L -o ~/Downloads/Teletube.zip \
-      https://github.com/Fingertips/teletube/releases/download/v0.0.3/Teletube.zip
+      https://github.com/Fingertips/teletube/releases/download/v0.0.4/Teletube.zip
     cd ~/Downloads
     unzip Teletube.zip
     mv Teletube.app /Applications
