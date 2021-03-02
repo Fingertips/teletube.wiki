@@ -8,4 +8,3 @@ Teletube and the SWITCHtube API are under **active development** and things **wi
     cd ~/Downloads
     unzip Teletube.zip
     mv Teletube.app /Applications
-    xattr -d com.apple.quarantine /Applications/Teletube.app/Contents/MacOS/teletube
