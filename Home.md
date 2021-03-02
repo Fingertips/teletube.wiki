@@ -10,6 +10,10 @@ Teletube and the SWITCHtube API are under **active development** and things **wi
     mv Teletube.app /Applications
     /Applications/Teletube.app/Contents/MacOS/teletube --help
 
+You may want to add `teletube` to your path, add the following to `~/.bash_profile` or `~/.zshrc`:
+
+    export PATH="$PATH:/Applications/Teletube.app/Contents/MacOS"
+
 ## Configure
 
 Run the following, but make sure to replace `<token>` with your actual token.
