@@ -21,6 +21,10 @@ Run the following, but make sure to replace `<token>` with your actual token:
 
     teletube config --endpoint https://tube.switch.ch --token <token>
 
+Or when you are connecting to the staging deployment:
+
+    teletube config --endpoint https://staging.tube.switch.ch --token <token>
+
 If your account is properly configured you can fetch your own profile information:
 
     teletube profiles me
