@@ -4,7 +4,8 @@ Teletube and the SWITCHtube API are under **active development** and things **wi
 
 ## Install
 
-    curl -L -o ~/Downloads/Teletube.zip https://github.com/Fingertips/teletube/releases/download/v0.0.3/Teletube.zip
+    curl -L -o ~/Downloads/Teletube.zip \
+      https://github.com/Fingertips/teletube/releases/download/v0.0.3/Teletube.zip
     cd ~/Downloads
     unzip Teletube.zip
     mv Teletube.app /Applications
@@ -19,6 +20,10 @@ You may want to add `teletube` to your path, add the following to `~/.bash_profi
 Run the following, but make sure to replace `<token>` with your actual token.
 
     teletube config --endpoint https://tube.switch.ch --token <token>
+
+If your account is not properly configured you can fetch your own profile information.
+
+    teletube profiles me
 
 ## Troubleshooting
 
