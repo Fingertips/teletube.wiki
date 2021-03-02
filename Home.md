@@ -18,7 +18,7 @@ You may want to add `teletube` to your path, add the following to `~/.bash_profi
 
 Run the following, but make sure to replace `<token>` with your actual token.
 
-    /Applications/Teletube.app/Contents/MacOS/teletube config --endpoint https://tube.switch.ch --token <token>
+    teletube config --endpoint https://tube.switch.ch --token <token>
 
 ## Troubleshooting
 
