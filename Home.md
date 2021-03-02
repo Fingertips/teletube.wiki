@@ -8,6 +8,7 @@ Teletube and the SWITCHtube API are under **active development** and things **wi
     cd ~/Downloads
     unzip Teletube.zip
     mv Teletube.app /Applications
+    /Applications/Teletube.app/Contents/MacOS/teletube --help
 
 ## Troubleshooting
 
