@@ -17,11 +17,11 @@ You may want to add `teletube` to your path, add the following to `~/.bash_profi
 
 ## Configure
 
-Run the following, but make sure to replace `<token>` with your actual token.
+Run the following, but make sure to replace `<token>` with your actual token:
 
     teletube config --endpoint https://tube.switch.ch --token <token>
 
-If your account is not properly configured you can fetch your own profile information.
+If your account is properly configured you can fetch your own profile information:
 
     teletube profiles me
 
