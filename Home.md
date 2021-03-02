@@ -15,6 +15,8 @@ You may want to add `teletube` to your path, add the following to `~/.bash_profi
 
     export PATH="$PATH:/Applications/Teletube.app/Contents/MacOS"
 
+Then open a new terminal to load the changed files.
+
 ## Configure
 
 Run the following, but make sure to replace `<token>` with your actual token:
