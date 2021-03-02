@@ -4,9 +4,9 @@ Teletube and the SWITCHtube API are under **active development** and things **wi
 
 ## Install
 
-    curl -L -o ~/Downloads/teletube.tar.bz2 https://github.com/Fingertips/teletube/releases/download/v0.0.3/teletube-macos.tar.bz2
+    curl -L -o ~/Downloads/Teletube.zip https://github.com/Fingertips/teletube/releases/download/v0.0.3/Teletube.zip
     cd ~/Downloads
-    tar -xvjf teletube.tar.bz2
-    sudo mkdir -p /usr/local/bin
-    mv teletube /usr/local/bin
-    xattr -d com.apple.quarantine /usr/local/bin/teletube
+    unzip Teletube.zip
+    rm -Rf __MACOSX 
+    mv Teletube.app /Applications
+    xattr -d com.apple.quarantine /Applications/Teletube.app/Contents/MacOS/teletube
